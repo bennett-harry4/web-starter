@@ -1,0 +1,6 @@
+# bennett-harry4/web-starter
+node_modules/
+dist/
+.DS_Store
+*.swo
+*.log
